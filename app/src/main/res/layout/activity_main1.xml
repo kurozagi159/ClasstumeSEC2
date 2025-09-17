@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".mainActivity1"
+    android:background="@color/themcolor">
+
+    <TextView
+        android:id="@+id/real_time_clock"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:text="00:00:00" />
+
+    <TextView
+        android:id="@+id/title_classtume"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="16dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:text="Classtume"
+        android:textColor="@color/black"
+        android:textSize="45sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/date_text_view"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="@id/title_classtume"
+        app:layout_constraintTop_toBottomOf="@id/title_classtume"
+        tools:text="วันจันทร์ ที่ 13 ตุลาคม 2568" />
+
+    <TextView
+        android:id="@+id/header_schedule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:text="ตารางเรียนวันนี้"
+        android:textColor="@color/black"
+        android:textSize="30sp"
+        app:layout_constraintStart_toStartOf="@id/title_classtume"
+        app:layout_constraintTop_toBottomOf="@id/date_text_view" />
+
+    <TextView
+        android:id="@+id/schedule_morning"
+        android:layout_width="0dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/draw_text_corner"
+        app:layout_constraintTop_toBottomOf="@id/header_schedule"
+        app:layout_constraintStart_toStartOf="@id/title_classtume"
+        app:layout_constraintEnd_toEndOf="@id/title_classtume" />
+
+    <TextView
+        android:id="@+id/schedule_time_morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:text=""
+        app:layout_constraintStart_toStartOf="@id/schedule_morning"
+        app:layout_constraintEnd_toEndOf="@id/schedule_morning"
+        app:layout_constraintTop_toTopOf="@id/schedule_morning" />
+
+    <TextView
+        android:id="@+id/schedule_subject_morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-40dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        android:text=""
+        app:layout_constraintTop_toBottomOf="@id/schedule_time_morning"
+        app:layout_constraintBottom_toBottomOf="@id/schedule_morning"
+        app:layout_constraintStart_toStartOf="@id/schedule_morning"
+        app:layout_constraintEnd_toEndOf="@id/schedule_morning" />
+
+    <TextView
+        android:id="@+id/schedule_room_morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="@id/schedule_morning"
+        app:layout_constraintEnd_toEndOf="@id/schedule_morning"
+        app:layout_constraintStart_toStartOf="@id/schedule_morning" />
+
+    <TextView
+        android:id="@+id/count_down_morning"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="@id/schedule_morning"
+        app:layout_constraintTop_toTopOf="@id/schedule_morning" />
+
+    <!-- [เหมือนเดิม] กรอบพื้นหลังสำหรับตารางเรียนช่วงบ่าย -->
+    <TextView
+        android:id="@+id/schedule_afternoon"
+        android:layout_width="0dp"
+        android:layout_height="130dp"
+        android:layout_marginTop="16dp"
+        android:background="@drawable/draw_text_corner"
+        app:layout_constraintTop_toBottomOf="@id/schedule_morning"
+        app:layout_constraintStart_toStartOf="@id/schedule_morning"
+        app:layout_constraintEnd_toEndOf="@id/schedule_morning" />
+
+    <!-- [ใหม่] TextView สำหรับ "เวลาเรียน" ช่วงบ่าย -->
+    <TextView
+        android:id="@+id/schedule_time_afternoon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="18sp"
+        android:text=""
+        app:layout_constraintStart_toStartOf="@id/schedule_afternoon"
+        app:layout_constraintEnd_toEndOf="@id/schedule_afternoon"
+        app:layout_constraintTop_toTopOf="@id/schedule_afternoon" />
+
+    <!-- [ใหม่] TextView สำหรับ "ชื่อวิชา" ช่วงบ่าย -->
+    <TextView
+        android:id="@+id/schedule_subject_afternoon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="-40dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:gravity="center"
+        android:textColor="@color/black"
+        android:textSize="17sp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="@id/schedule_afternoon"
+        app:layout_constraintEnd_toEndOf="@id/schedule_afternoon"
+        app:layout_constraintStart_toStartOf="@id/schedule_afternoon"
+        app:layout_constraintTop_toBottomOf="@id/schedule_time_afternoon" />
+
+    <!-- [ใหม่] TextView สำหรับ "ห้องเรียน" ช่วงบ่าย -->
+    <TextView
+        android:id="@+id/schedule_room_afternoon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:text=""
+        app:layout_constraintBottom_toBottomOf="@id/schedule_afternoon"
+        app:layout_constraintEnd_toEndOf="@id/schedule_afternoon"
+        app:layout_constraintStart_toStartOf="@id/schedule_afternoon" />
+
+    <!-- [แก้ไข] ตัวนับถอยหลังสำหรับช่วงบ่าย -->
+    <TextView
+        android:id="@+id/count_down_afternoon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginEnd="16dp"
+        android:fontFamily="@font/prompt_light"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:text=""
+        app:layout_constraintEnd_toEndOf="@id/schedule_afternoon"
+        app:layout_constraintTop_toTopOf="@id/schedule_afternoon" />
+
+    <TextView
+        android:id="@+id/header_dress_code"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/prompt_light"
+        android:text="การแต่งกาย"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/schedule_afternoon"
+        app:layout_constraintStart_toStartOf="@id/header_schedule" />
+
+    <TextView
+        android:id="@+id/dress_code_text"
+        android:layout_width="0dp"
+        android:layout_height="110dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/draw_text_corner"
+        android:fontFamily="@font/prompt_light"
+        android:gravity="center"
+        android:text="ชุดนักศึกษา"
+        android:textSize="30sp"
+        android:textColor="@color/black"
+        app:layout_constraintTop_toBottomOf="@id/header_dress_code"
+        app:layout_constraintStart_toStartOf="@id/schedule_afternoon"
+        app:layout_constraintEnd_toEndOf="@id/schedule_afternoon" />
+
+    <ImageView
+        android:id="@+id/dress_code_image"
+        android:layout_width="67dp"
+        android:layout_height="74dp"
+        android:layout_marginStart="16dp"
+        android:src="@drawable/images1"
+        app:layout_constraintTop_toTopOf="@id/dress_code_text"
+        app:layout_constraintBottom_toBottomOf="@id/dress_code_text"
+        app:layout_constraintStart_toStartOf="@id/dress_code_text" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

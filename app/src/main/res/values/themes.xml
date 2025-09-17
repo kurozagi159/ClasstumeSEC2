@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.MyProj3k" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+
+        <!-- 1. ทำให้ Status Bar โปร่งใส -->
+        <item name="android:statusBarColor">@color/background</item>
+
+        <!-- 2. (สำคัญ) ทำให้พื้นหลังแอปแสดงผลเต็มจอไปถึงข้างหลัง Status Bar -->
+        <item name="android:windowLightStatusBar" tools:targetApi="m">true</item>
+
+        <!-- 3. (สำหรับ Android 8.0+) ทำให้ Navigation Bar (ปุ่ม Back/Home/Recent) โปร่งใสด้วย (แนะนำ) -->
+        <item name="android:navigationBarColor">@color/background</item>
+    </style>
+
+    <style name="Theme.MyProj3k" parent="Base.Theme.MyProj3k" />
+</resources>
